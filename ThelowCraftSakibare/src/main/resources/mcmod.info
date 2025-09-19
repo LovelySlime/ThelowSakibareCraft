@@ -1,0 +1,16 @@
+[
+{
+  "modid": "ThelowSakibareCraft",
+  "name": "Thelow Sakibare Craft",
+  "description": "アイテムのクラフトや発見時に演出を追加します。",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Sura"],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
